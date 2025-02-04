@@ -1,4 +1,4 @@
-L'architecture proposé est la suivante :
+L'architecture proposée est la suivante :
 
 ![image](https://github.com/user-attachments/assets/c2a8d36d-34a5-417f-bf04-b4564bc2a25e)
 
