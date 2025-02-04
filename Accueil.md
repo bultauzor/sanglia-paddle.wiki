@@ -4,4 +4,4 @@ Nous favorisons la création de poules de 4 joueurs, puis 5 puis 3.
 Suite à la génération des poules, chaque joueur joue contre chaque joueur pour ensuite split en deux tableaux, un gagnant et un perdant, et ainsi de suite. 
 A la fin du tournoi, tous les joueurs peuvent connaître leur position exacte dans le classement.
 
-L'architecture est détaillé dans la page [Architecture](Architecture).
+L'architecture est détaillée dans la page [Architecture](Architecture).
